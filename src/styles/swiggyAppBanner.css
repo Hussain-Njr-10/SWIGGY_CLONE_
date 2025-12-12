@@ -1,0 +1,14 @@
+.swiggy-banner-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background: #111827; /* Matches Swiggy dark background */
+  /* padding: 60px 0; */
+}
+
+.swiggy-banner-img {
+  width: 100%;
+  /* max-width: 1200px; */
+  /* border-radius: 20px; */
+  display: block;
+}

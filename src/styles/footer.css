@@ -1,0 +1,124 @@
+.swiggy-footer {
+  background: #f5f5f6;
+  padding-top: 40px;
+  font-family: sans-serif;
+  color: #333;
+}
+
+/* Top Footer Container */
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  gap: 50px;
+}
+
+.footer-left {
+  width: 25%;
+}
+
+.footer-logo {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.footer-columns {
+  width: 75%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+}
+
+/* Column */
+.footer-col h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+  cursor: pointer;
+}
+.footer-col ul li a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  width: 100%;
+}
+
+.footer-col ul li:hover {
+  opacity: 1;
+}
+
+/* Subtitle inside column */
+.footer-subtitle {
+  margin-top: 20px;
+}
+
+/* Dropdown */
+.city-dropdown {
+  margin-top: 12px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Social Icons */
+.social-icons span {
+  margin-right: 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Bottom App Section */
+.footer-app-section {
+  margin-top: 40px;
+  padding: 30px 0;
+  border-top: 1px solid #dedede;
+  text-align: center;
+}
+
+.footer-app-section p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.app-buttons img {
+  width: 150px;
+  margin: 0 10px;
+}
+
+/* Responsiveness */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+  }
+
+  .footer-columns {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-left {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-columns {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .app-buttons img {
+    width: 130px;
+  }
+}

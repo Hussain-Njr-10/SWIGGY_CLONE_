@@ -1,0 +1,166 @@
+.rest-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.rest-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Slider */
+.rest-slider-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.rest-slider {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 0;
+}
+
+.rest-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* Card */
+.rest-card {
+  min-width: 360px;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Image */
+.rest-img-wrap {
+  position: relative;
+  height: 220px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.rest-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rest-gradient {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 70%;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+/* Text Overlay */
+.rest-info-top {
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  right: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rest-name {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.rest-rating {
+  background: #00b15e;
+  padding: 4px 10px;
+  border-radius: 16px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Details */
+.rest-details {
+  padding: 16px 20px;
+  font-size: 14px;
+}
+
+.rest-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+  color: #555;
+}
+
+/* Tag */
+.rest-tag {
+  background: #f2f2f2;
+  color: #333;
+  padding: 6px 12px;
+  border-radius: 14px;
+  display: inline-flex;
+  margin: 10px 0;
+  font-size: 13px;
+}
+
+/* Offer Section */
+.rest-offer-box {
+  background: #e8fff0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.rest-offer-1 {
+  color: #009b5c;
+}
+
+.rest-offer-2 {
+  color: #007f45;
+}
+
+.rest-bank-offer {
+  margin-top: 10px;
+  background: #e4ffef;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #009b5c;
+}
+
+/* Arrows */
+.rest-arrow {
+  position: absolute;
+  top: 110px;
+  background: #f1f1f1;
+  border: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+  z-index: 20;
+}
+
+.rest-arrow:hover {
+  background: #e3e3e3;
+}
+
+.rest-arrow.left {
+  left: -20px;
+}
+
+.rest-arrow.right {
+  right: -20px;
+}
